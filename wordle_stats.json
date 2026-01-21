@@ -1,0 +1,128 @@
+{
+  "player5": {
+    "nickname": "player5",
+    "totalWins": 90,
+    "totalAttempts": 270,
+    "gamesWithoutHints": 90,
+    "totalGameTime": 450000
+  },
+  "player13": {
+    "nickname": "player13",
+    "totalWins": 117,
+    "totalAttempts": 351,
+    "gamesWithoutHints": 117,
+    "totalGameTime": 585000
+  },
+  "player12": {
+    "nickname": "player12",
+    "totalWins": 216,
+    "totalAttempts": 648,
+    "gamesWithoutHints": 216,
+    "totalGameTime": 1080000
+  },
+  "player6": {
+    "nickname": "player6",
+    "totalWins": 108,
+    "totalAttempts": 324,
+    "gamesWithoutHints": 108,
+    "totalGameTime": 540000
+  },
+  "player11": {
+    "nickname": "player11",
+    "totalWins": 198,
+    "totalAttempts": 594,
+    "gamesWithoutHints": 198,
+    "totalGameTime": 990000
+  },
+  "player7": {
+    "nickname": "player7",
+    "totalWins": 126,
+    "totalAttempts": 378,
+    "gamesWithoutHints": 126,
+    "totalGameTime": 630000
+  },
+  "player10": {
+    "nickname": "player10",
+    "totalWins": 180,
+    "totalAttempts": 540,
+    "gamesWithoutHints": 180,
+    "totalGameTime": 900000
+  },
+  "player8": {
+    "nickname": "player8",
+    "totalWins": 144,
+    "totalAttempts": 432,
+    "gamesWithoutHints": 144,
+    "totalGameTime": 720000
+  },
+  "player1": {
+    "nickname": "player1",
+    "totalWins": 105,
+    "totalAttempts": 375,
+    "gamesWithoutHints": 87,
+    "totalGameTime": 606000
+  },
+  "player2": {
+    "nickname": "player2",
+    "totalWins": 75,
+    "totalAttempts": 240,
+    "gamesWithoutHints": 75,
+    "totalGameTime": 411000
+  },
+  "player3": {
+    "nickname": "player3",
+    "totalWins": 84,
+    "totalAttempts": 243,
+    "gamesWithoutHints": 84,
+    "totalGameTime": 411000
+  },
+  "player15": {
+    "nickname": "player15",
+    "totalWins": 135,
+    "totalAttempts": 405,
+    "gamesWithoutHints": 135,
+    "totalGameTime": 675000
+  },
+  "player4": {
+    "nickname": "player4",
+    "totalWins": 72,
+    "totalAttempts": 216,
+    "gamesWithoutHints": 72,
+    "totalGameTime": 360000
+  },
+  "player14": {
+    "nickname": "player14",
+    "totalWins": 126,
+    "totalAttempts": 378,
+    "gamesWithoutHints": 126,
+    "totalGameTime": 630000
+  },
+  "player9": {
+    "nickname": "player9",
+    "totalWins": 162,
+    "totalAttempts": 486,
+    "gamesWithoutHints": 162,
+    "totalGameTime": 810000
+  },
+  "playerTest2": {
+    "nickname": "playerTest2",
+    "totalWins": 1,
+    "totalAttempts": 2,
+    "gamesWithoutHints": 1,
+    "totalGameTime": 5000
+  },
+  "playerTest1": {
+    "nickname": "playerTest1",
+    "totalWins": 1,
+    "totalAttempts": 5,
+    "gamesWithoutHints": 1,
+    "totalGameTime": 5000
+  },
+  "playerTest3": {
+    "nickname": "playerTest3",
+    "totalWins": 1,
+    "totalAttempts": 3,
+    "gamesWithoutHints": 1,
+    "totalGameTime": 5000
+  }
+}

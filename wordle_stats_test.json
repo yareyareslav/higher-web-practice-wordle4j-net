@@ -1,0 +1,16 @@
+{
+  "player1": {
+    "nickname": "player1",
+    "totalWins": 2,
+    "totalAttempts": 6,
+    "gamesWithoutHints": 2,
+    "totalGameTime": 10000
+  },
+  "player2": {
+    "nickname": "player2",
+    "totalWins": 1,
+    "totalAttempts": 4,
+    "gamesWithoutHints": 1,
+    "totalGameTime": 6000
+  }
+}
